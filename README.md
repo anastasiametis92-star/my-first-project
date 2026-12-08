@@ -1,2 +1,3 @@
 # my-first-project
-This is my firs projoct!
+
+This is my firs project!
